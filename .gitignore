@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+.yarn/cache/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+ipfs-upload.config.json
+
+# Hardhat / Solidity
+artifacts/
+artifacts-zk/
+cache/
+cache-zk/
+coverage/
+coverage.json
+deployments/default/
+deployments/localhost/
+**/packages/hardhat/generated/
+**/packages/hardhat/types/
+temp/
+
+# Next.js / Vercel / Build
+.next/
+out/
+build/
+dist/
+.vercel/
+next-env.d.ts
+*.tsbuildinfo
+
+# Logs & caches
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.eslintcache
+
+# Husky
+.husky/_/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
